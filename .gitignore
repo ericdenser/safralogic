@@ -3,7 +3,6 @@ sdkconfig
 sdkconfig.old
 build/
 managed_components/
-dependencies.lock
 
 # Python
 __pycache__/
@@ -12,3 +11,6 @@ __pycache__/
 
 # Gerado (o zip repete a pasta stl/)
 maquete2/stl.zip
+
+# Endereços da plataforma (local)
+firmware/sdkconfig.defaults.local
